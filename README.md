@@ -3,7 +3,6 @@
 A web portal for a mobile telecom provider, built with ASP.NET Web Forms (C#) on top of a SQL Server database. Customers log in with their mobile number to manage their account; administrators get dashboards over customers, plans, payments and support tickets.
 
 > Built as a university databases course project at the German University in Cairo.
-> Team: [add teammates' names, or remove this line if it was solo work]
 
 ## Features
 
