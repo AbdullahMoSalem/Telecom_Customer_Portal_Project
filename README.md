@@ -47,6 +47,8 @@ Requirements: Windows, Visual Studio with the ASP.NET workload, .NET Framework 4
    ```
 4. Press **F5**. The site opens on `login.aspx`.
 
+**Demo admin login:** username `Admin`, password `123` (built into the course project; no real data).
+
 ## Tech
 
 C# · ASP.NET Web Forms · SQL Server · T-SQL (stored procedures, views, functions) · ADO.NET

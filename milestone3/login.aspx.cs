@@ -22,6 +22,7 @@ namespace milestone3
                 string mobileNo = username.Text;
                 string pass = password.Text;
 
+                // Demo admin account for this course project (no real data). See README.
                 if (mobileNo == "Admin" && pass == "123")
                 {
                     Response.Redirect("admin_component1.aspx");
