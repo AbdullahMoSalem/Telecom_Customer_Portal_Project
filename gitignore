@@ -1,0 +1,17 @@
+# Build output
+bin/
+obj/
+packages/
+*.dll
+*.pdb
+*.cache
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# macOS
+.DS_Store
+._*
+__MACOSX/

@@ -1,0 +1,5 @@
+Description:
+Telecom customer & admin portal built with ASP.NET Web Forms (C#) and SQL Server — stored procedures, views and parameterised queries for payments, vouchers, cashback and plans.
+
+Topics:
+csharp  aspnet  sql-server  tsql  database  web-forms
